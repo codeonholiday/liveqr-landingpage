@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hiệu ứng alert quà TikTok Live trên OBS — cài trong 10 phút | LiveQR</title>
+  <meta name="description" content="Cách tạo hiệu ứng alert quà TikTok Live trên OBS: cảnh báo quà, follow, vào phòng bằng ảnh, video, Lottie, pháo hoa và giọng TTS. Dùng app LiveQR TikTok — license miễn phí đến hết 31/12." />
+  <meta name="author" content="LiveQR" />
+  <meta name="robots" content="index, follow" />
+  <meta name="keywords" content="alert quà tiktok, hiệu ứng quà tiktok live, cách tạo alert quà tiktok, alert gift tiktok obs, hiệu ứng tặng quà livestream, alert follow tiktok live, hiệu ứng live tiktok" />
+  <link rel="canonical" href="https://liveqr.me/huong-dan/hieu-ung-qua-tiktok-live/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://liveqr.me/huong-dan/hieu-ung-qua-tiktok-live/" />
+  <meta property="og:title" content="Hiệu ứng alert quà TikTok Live trên OBS — cài trong 10 phút" />
+  <meta property="og:description" content="Tạo alert quà, follow, vào phòng cho TikTok Live bằng ảnh/video/Lottie, pháo hoa avatar và giọng TTS. License miễn phí đến hết 31/12." />
+  <meta property="og:image" content="https://liveqr.me/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:site_name" content="LiveQR" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Hiệu ứng alert quà TikTok Live trên OBS — cài trong 10 phút" />
+  <meta name="twitter:description" content="Alert quà, follow, vào phòng cho TikTok Live — ảnh/video/Lottie + TTS. Miễn phí đến hết 31/12." />
+  <meta name="twitter:image" content="https://liveqr.me/og-image.png" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Hiệu ứng alert quà TikTok Live trên OBS — cài trong 10 phút",
+    "description": "Hướng dẫn tạo hiệu ứng alert quà, follow, vào phòng cho TikTok Live: ảnh/video/Lottie, pháo hoa avatar, giọng TTS, cooldown chống spam. Dùng app LiveQR TikTok miễn phí đến hết 31/12.",
+    "url": "https://liveqr.me/huong-dan/hieu-ung-qua-tiktok-live/",
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "author": {
+      "@type": "Organization",
+      "name": "LiveQR",
+      "url": "https://liveqr.me"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "LiveQR",
+      "url": "https://liveqr.me",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://liveqr.me/brand/logo-on-dark.svg"
+      }
+    },
+    "inLanguage": "vi"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Làm hiệu ứng alert quà TikTok Live có mất phí không?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Không, trong thời gian ưu đãi. License app LiveQR TikTok miễn phí 100% đến hết 31/12 — nhận key tại app.liveqr.me/licenses, toàn bộ tính năng hiệu ứng mở ngay, không khoá tính năng nào sau bản free."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Alert quà TikTok Live cần dùng OBS nào?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "OBS Studio hoặc Streamlabs OBS đều được — thêm Browser Source và dán URL overlay của LiveQR TikTok. Nếu stream thẳng bằng TikTok Live Studio không cần OBS: chọn Add Source → Source Link và dán URL overlay, hoặc dùng cửa sổ overlay với Window capture."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Alert quà hỗ trợ những định dạng nào?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Mỗi rule hiệu ứng gắn được ảnh, video hoặc animation Lottie, kèm pháo hoa avatar, âm thanh hoặc lời nhắn TTS tiếng Việt. Rule theo quà đích danh, mức quà tối thiểu, level, follow, vào phòng, chia sẻ, đăng ký, thả tim hoặc từ khoá bình luận."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Nhiều quà tặng cùng lúc có bị chồng alert không?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Không. LiveQR phát alert tuần tự theo hàng đợi — quà đến sau xếp hàng chờ, không đè âm thanh nhau. Riêng hiệu ứng vào phòng có thêm cooldown tùy chỉnh để chống spam khi nhiều người vào phòng liên tiếp."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://liveqr.me" },
+      { "@type": "ListItem", "position": 2, "name": "Hướng dẫn", "item": "https://liveqr.me/huong-dan/" },
+      { "@type": "ListItem", "position": 3, "name": "Hiệu ứng alert quà TikTok Live", "item": "https://liveqr.me/huong-dan/hieu-ung-qua-tiktok-live/" }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../styles.css" />
+
+  <style>
+    .article-hero { padding: 64px 0 40px; }
+    .article-breadcrumb { font-size: 13px; color: var(--muted); margin-bottom: 24px; }
+    .article-breadcrumb a { color: var(--purple); }
+    .article-breadcrumb span { margin: 0 6px; opacity: .5; }
+    .article-meta { font-size: 14px; color: var(--muted-2); margin-bottom: 32px; display: flex; gap: 16px; flex-wrap: wrap; }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .article-body { max-width: 720px; }
+    .article-body h2 { font-size: clamp(22px, 2.8vw, 30px); margin: 48px 0 16px; color: var(--text); }
+    .article-body h3 { font-size: clamp(18px, 2vw, 22px); margin: 32px 0 12px; color: var(--purple); }
+    .article-body p { color: var(--muted); line-height: 1.75; font-size: 16.5px; margin-bottom: 16px; }
+    .article-body ul, .article-body ol { color: var(--muted); line-height: 1.75; padding-left: 24px; margin-bottom: 16px; }
+    .article-body li { margin-bottom: 8px; font-size: 16px; }
+    .article-body strong { color: var(--text); }
+    .article-body a { color: var(--purple); font-weight: 600; }
+    .article-body a:hover { text-decoration: underline; }
+    .article-cta-box { margin: 48px 0; padding: 32px; background: var(--panel-2); border: 1px solid var(--purple-line); border-radius: var(--radius-lg); }
+    .article-cta-box h3 { margin: 0 0 12px; color: var(--text); font-size: 20px; }
+    .article-cta-box p { margin: 0 0 20px; }
+    .article-cta-box .cta-btns { display: flex; flex-wrap: wrap; gap: 12px; }
+    .step-list { list-style: none; padding: 0; counter-reset: steps; }
+    .step-list li { counter-increment: steps; display: flex; gap: 16px; margin-bottom: 20px; align-items: flex-start; }
+    .step-list li::before {
+      content: counter(steps);
+      display: grid; place-items: center; flex-shrink: 0;
+      width: 32px; height: 32px; border-radius: 50%;
+      background: var(--purple-soft); border: 1px solid var(--purple-line);
+      color: var(--purple); font-weight: 700; font-size: 14px;
+      margin-top: 2px;
+    }
+    .step-list li > div { flex: 1; }
+    .step-list li strong { display: block; color: var(--text); font-size: 16px; margin-bottom: 4px; }
+    .step-list li span { color: var(--muted); font-size: 15px; line-height: 1.6; }
+    .tip-box { padding: 16px 20px; background: rgba(94, 229, 162, .07); border: 1px solid rgba(94, 229, 162, .22); border-radius: var(--radius); margin: 20px 0; }
+    .tip-box strong { color: var(--green); }
+    .tip-box p { margin: 0; font-size: 15px; }
+    .promo-banner { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 16px 20px; background: rgba(155, 124, 255, .08); border: 1px solid var(--purple-line); border-radius: var(--radius); margin: 24px 0; }
+    .promo-banner p { margin: 0; font-size: 15.5px; }
+    .faq-section { margin-top: 48px; }
+  </style>
+</head>
+<body>
+
+  <!-- ══════════ HEADER ══════════ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="../../" aria-label="LiveQR — trang chủ">
+        <img class="brand-logo" src="../../brand/logo-on-dark.svg" alt="LiveQR" height="28" width="148" />
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Điều hướng chính">
+        <a href="../../#demo">Demo</a>
+        <a href="../../#features">Tính năng</a>
+        <a href="../../liveqr-tiktok/">App TikTok</a>
+        <a href="../../#pricing">Giá</a>
+        <a href="../../#faq">FAQ</a>
+        <a class="nav-cta-mobile" href="../../liveqr-tiktok/">Tải app miễn phí</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm" href="https://app.liveqr.me/licenses" target="_blank" rel="noopener">Nhận key miễn phí</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Mở menu" aria-expanded="false" aria-controls="mainNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="article-hero">
+      <div class="container">
+        <nav class="article-breadcrumb" aria-label="Breadcrumb">
+          <a href="../../">Trang chủ</a>
+          <span aria-hidden="true">›</span>
+          <a href="../">Hướng dẫn</a>
+          <span aria-hidden="true">›</span>
+          <span>Hiệu ứng alert quà TikTok Live</span>
+        </nav>
+
+        <div class="article-body">
+          <h1 style="font-size:clamp(28px,4vw,46px);letter-spacing:-.03em;margin-bottom:16px;">
+            Hiệu ứng alert quà TikTok Live trên OBS — cài trong 10 phút
+          </h1>
+          <div class="article-meta">
+            <span>📅 Cập nhật tháng 12/2026</span>
+            <span>⏱ Đọc trong 6 phút</span>
+            <span>✍️ LiveQR</span>
+          </div>
+
+          <div class="promo-banner">
+            <p>🎁 <strong>Ưu đãi cuối năm:</strong> license app LiveQR TikTok <strong>miễn phí 100% đến hết 31/12</strong> — toàn bộ tính năng hiệu ứng mở ngay, không bản Pro.</p>
+          </div>
+
+          <p>
+            Alert quà là thứ khiến khán giả muốn tặng quà tiếp: vừa tặng xong, tên và avatar của họ hiện lên màn hình kèm hiệu ứng và giọng cảm ơn — cảm giác được vinh danh ngay lập tức. Streamer lớn đều có hệ thống alert riêng. Bài này hướng dẫn bạn tạo bộ alert quà TikTok Live đầy đủ (quà, follow, vào phòng, chia sẻ…) trên OBS trong khoảng 10 phút, bằng app LiveQR TikTok.
+          </p>
+
+          <h2>Alert quà TikTok Live gồm những gì?</h2>
+
+          <p>Một bộ alert hoàn chỉnh cần phản ứng được với nhiều sự kiện, không chỉ quà:</p>
+          <ul>
+            <li><strong>Alert quà đích danh</strong> — rule riêng cho từng quà cụ thể trong danh sách TikTok (Rose, TikTok, Galaxy…) — quà lớn plays hiệu ứng lớn</li>
+            <li><strong>Alert theo mức quà</strong> — rule theo số coin tối thiểu, ví dụ mọi quà từ 99 coin trở lên đều plays hiệu ứng VIP</li>
+            <li><strong>Alert follow, chia sẻ, thả tim, đăng ký</strong> — tương tác miễn phí cũng được ghi nhận và cảm ơn trên sóng</li>
+            <li><strong>Alert vào phòng</strong> — chào khán giả mới vào; hỗ trợ rule riêng cho TOP gifter và Super Fan vào phòng, kèm cooldown chống spam</li>
+            <li><strong>Alert theo level và từ khoá bình luận</strong> — ví dụ chơi trò: bình luận chứa "GG" sẽ plays hiệu ứng</li>
+          </ul>
+          <p>
+            Mỗi rule gắn được <strong>ảnh, video hoặc animation Lottie</strong>, kèm <strong>pháo hoa avatar</strong>, <strong>âm thanh</strong> hoặc <strong>lời nhắn TTS tiếng Việt</strong> ("Cảm ơn anh Nam đã tặng 99 roses!"). Alert phát tuần tự theo hàng đợi — nhiều quà cùng lúc không đè âm thanh nhau.
+          </p>
+
+          <h2>Cần chuẩn bị gì?</h2>
+
+          <ul>
+            <li><strong>App LiveQR TikTok</strong> — tải tại <a href="../../liveqr-tiktok/" target="_blank" rel="noopener">liveqr.me/liveqr-tiktok</a>, có bản Windows và macOS</li>
+            <li><strong>License key miễn phí</strong> — nhận tại <a href="https://app.liveqr.me/licenses" target="_blank" rel="noopener">app.liveqr.me/licenses</a> (miễn phí đến hết 31/12)</li>
+            <li><strong>OBS Studio / Streamlabs / TikTok Live Studio</strong> — bất kỳ phần mềm live nào hỗ trợ Browser Source hoặc Source Link</li>
+            <li><strong>Ảnh/video/Lottie cho hiệu ứng</strong> — có thể bỏ trống, app có sẵn hiệu ứng mặc định kèm pháo hoa avatar</li>
+          </ul>
+
+          <h2>Hướng dẫn tạo alert quà TikTok Live từng bước</h2>
+
+          <ol class="step-list">
+            <li>
+              <div>
+                <strong>Nhận key miễn phí và cài app</strong>
+                <span>Vào <a href="https://app.liveqr.me/licenses" target="_blank" rel="noopener">License app</a> bấm <strong>Nhận key miễn phí</strong> → copy key. Tải app tại <a href="../../liveqr-tiktok/" target="_blank" rel="noopener">liveqr.me/liveqr-tiktok</a>, mở tab <strong>License</strong>, dán key và kích hoạt.</span>
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Kết nối TikTok Live</strong>
+                <span>Tab <strong>Kết nối</strong> — nhập username TikTok của kênh. App nhận sự kiện quà, follow, vào phòng… theo thời gian thực khi bạn lên sóng.</span>
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Tạo rule hiệu ứng đầu tiên</strong>
+                <span>Vào tab <strong>Hiệu ứng</strong> → chọn điểm trigger: quà đích danh, mức quà tối thiểu, level, follow, vào phòng, chia sẻ, đăng ký, thả tim hoặc từ khoá bình luận. Ví dụ: chọn <strong>Quà đích danh → Rose</strong> để alert riêng cho quà Rose.</span>
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Gắn hiệu ứng cho rule</strong>
+                <span>Chọn ảnh, video hoặc Lottie muốn hiện; bật <strong>pháo hoa avatar</strong> nếu muốn tên người tặng bùng nổ trên màn hình; thêm <strong>âm thanh</strong> hoặc <strong>lời nhắn TTS</strong> ("Cảm ơn {tên} đã tặng quà!"). Lưu rule.</span>
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Chỉnh cooldown cho hiệu ứng vào phòng</strong>
+                <span>Hiệu ứng vào phòng dễ bị spam khi nhiều người vào cùng lúc — đặt khoảng lặng (cooldown) để chỉ chào theo nhịp hợp lý, không loàn âm cả phiên.</span>
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Đưa overlay lên OBS</strong>
+                <span>Tab <strong>Overlay</strong> → copy URL → OBS Studio: Sources → <b>+</b> → <b>Browser</b>, dán URL, đặt 1920×1080, tick <b>"Shutdown source when not visible"</b>. Stream bằng TikTok Live Studio không cần OBS: <b>Add Source → Source Link</b> và dán URL, hoặc bấm <b>Mở cửa sổ overlay</b> rồi Window capture.</span>
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Test alert trước khi live</strong>
+                <span>Mỗi rule có nút <strong>chạy thử</strong> trong app — bấm để xem hiệu ứng ngay trên overlay demo, chỉnh vị trí và kích thước widget bằng cách kéo trực tiếp trước khi lên sóng thật.</span>
+              </div>
+            </li>
+          </ol>
+
+          <div class="tip-box">
+            <p><strong>💡 Mẹo:</strong> Đặt alert quà lớn ở giữa màn hình với pháo hoa avatar + TTS, alert quà nhỏ ở góc màn hình không âm thanh — khán giả thấy rõ sự khác biệt giữa tặng 1 rose và tặng galaxy, từ đó đẩy nhau tặng quà lớn hơn.</p>
+          </div>
+
+          <h2>Mẹo làm alert quà TikTok Live giữ chân khán giả</h2>
+
+          <ul>
+            <li>
+              <strong>Phân tầng hiệu ứng theo giá trị quà</strong> — quà nhỏ plays nhanh gọn, quà lớn plays lâu hơn với pháo hoa + lời cảm ơn TTS. Khán giả thấy "đẳng cấp" của quà mình tặng.
+            </li>
+            <li>
+              <strong>Kết hợp đồng hồ ± giờ</strong> — quà cộng thêm thời gian live khiến cả phòng cùng hộ bạn kéo dài phiên live. Xem hướng dẫn chi tiết: <a href="../cong-tru-thoi-gian-live-theo-qua-tang-tiktok/">đồng hồ quà ± giờ</a>.
+            </li>
+            <li>
+              <strong>Đừng bỏ qua tương tác miễn phí</strong> — alert follow và vào phòng giá rẻ nhưng tạo cảm giác phòng live sống động, người mới vào được chào đón sẽ ở lại lâu hơn. Xem thêm: <a href="../hieu-ung-vao-phong-top-1-tiktok-live/">hiệu ứng vào phòng TOP 1</a>.
+            </li>
+            <li>
+              <strong>Test mọi rule trước buổi live</strong> — 5 phút chạy thử giúp tránh cảnh alert lỗi giữa sóng, đặc biệt với video/Lottie tự làm.
+            </li>
+          </ul>
+
+          <div class="article-cta-box">
+            <h3>Tạo bộ alert quà TikTok Live miễn phí ngay hôm nay</h3>
+            <p>License miễn phí 100% đến hết 31/12 — nhận key, tải app, tạo rule đầu tiên trong 10 phút. Hỗ trợ cài đặt qua Zalo nếu cần.</p>
+            <div class="cta-btns">
+              <a class="btn btn-primary btn-lg" href="https://app.liveqr.me/licenses" target="_blank" rel="noopener">Nhận key miễn phí</a>
+              <a class="btn btn-ghost btn-lg" href="../../liveqr-tiktok/">Tải app LiveQR TikTok</a>
+              <a class="btn btn-ghost btn-lg" href="https://zalo.me/84394675935" target="_blank" rel="noopener">💬 Hỏi qua Zalo</a>
+            </div>
+          </div>
+
+          <div class="faq-list" id="faq">
+            <h2>Câu hỏi thường gặp</h2>
+
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false">Làm hiệu ứng alert quà TikTok Live có mất phí không?<span class="faq-icon"></span></button>
+              <div class="faq-a"><p>Không, trong thời gian ưu đãi. <strong>License app LiveQR TikTok miễn phí 100% đến hết 31/12</strong> — nhận key tại <a href="https://app.liveqr.me/licenses" target="_blank" rel="noopener">License app</a>, toàn bộ tính năng hiệu ứng mở ngay, không khoá tính năng nào sau bản free.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false">Alert quà TikTok Live cần dùng OBS nào?<span class="faq-icon"></span></button>
+              <div class="faq-a"><p><strong>OBS Studio</strong> hoặc <strong>Streamlabs OBS</strong> đều được — thêm Browser Source và dán URL overlay của LiveQR TikTok. Stream thẳng bằng <strong>TikTok Live Studio</strong> không cần OBS: chọn Add Source → Source Link và dán URL, hoặc dùng cửa sổ overlay với Window capture.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false">Alert quà hỗ trợ những định dạng nào?<span class="faq-icon"></span></button>
+              <div class="faq-a"><p>Mỗi rule gắn được <strong>ảnh, video hoặc animation Lottie</strong>, kèm <strong>pháo hoa avatar</strong>, <strong>âm thanh</strong> hoặc <strong>lời nhắn TTS tiếng Việt</strong>. Rule theo quà đích danh, mức quà tối thiểu, level, follow, vào phòng (kèm TOP gifter, Super Fan), chia sẻ, đăng ký, thả tim hoặc từ khoá bình luận.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false">Nhiều quà tặng cùng lúc có bị chồng alert không?<span class="faq-icon"></span></button>
+              <div class="faq-a"><p>Không. LiveQR phát alert <strong>từ từ theo hàng đợi</strong> — quà đến sau xếp hàng chờ, không đè âm thanh nhau. Riêng hiệu ứng vào phòng có thêm <strong>cooldown</strong> tùy chỉnh để chống spam khi nhiều người vào phòng liên tiếp.</p></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../../">
+          <img class="brand-logo" src="../../brand/logo-on-dark.svg" alt="LiveQR" height="28" width="148" />
+        </a>
+        <p>Donate VietQR về thẳng tài khoản ngân hàng. App LiveQR TikTok cho overlay &amp; TTS TikTok Live.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Sản phẩm</h4>
+        <a href="../../liveqr-tiktok/">LiveQR TikTok (tải app)</a>
+        <a href="https://app.liveqr.me/licenses" target="_blank" rel="noopener">Nhận key miễn phí</a>
+        <a href="../../#demo">Demo alert</a>
+        <a href="../../#pricing">Bảng giá</a>
+      </div>
+      <div class="footer-col">
+        <h4>Hướng dẫn</h4>
+        <a href="../doc-binh-luan-tiktok-live/">Đọc bình luận TikTok Live</a>
+        <a href="../cong-tru-thoi-gian-live-theo-qua-tang-tiktok/">Đồng hồ quà ± giờ</a>
+        <a href="../hieu-ung-qua-tiktok-live/">Hiệu ứng alert quà</a>
+        <a href="../hieu-ung-vao-phong-top-1-tiktok-live/">Hiệu ứng vào phòng TOP 1</a>
+        <a href="../nhan-donate-tiktok-live/">Nhận donate TikTok Live</a>
+        <a href="../">Xem tất cả</a>
+      </div>
+      <div class="footer-col">
+        <h4>Liên hệ</h4>
+        <a href="https://zalo.me/84394675935" target="_blank" rel="noopener">Zalo: 0394 675 935</a>
+        <a href="tel:0394675935">Gọi: 0394675935</a>
+        <a href="https://www.facebook.com/profile.php?id=61594529878517" target="_blank" rel="noopener">Fanpage Facebook</a>
+        <a href="/privacy/">Chính sách bảo mật</a>
+        <a href="/terms/">Điều khoản sử dụng</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 LiveQR. Số liệu so sánh theo thông tin công khai của các nền tảng (9/2026).</span>
+    </div>
+  </footer>
+
+  <script src="../../script.js"></script>
+</body>
+</html>

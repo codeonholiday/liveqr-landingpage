@@ -7,7 +7,7 @@
 - Tên sản phẩm: LiveQR
 - Website: https://liveqr.me
 - Đăng ký / dashboard web: https://app.liveqr.me
-- App desktop TikTok Live (macOS & Windows): https://liveqr.me/liveqr-tiktok/ — tải từ https://media.liveqr.me/desktop/
+- App desktop TikTok Live (macOS & Windows): https://liveqr.me/liveqr-tiktok/ — tải từ https://media.liveqr.me/desktop/. Ưu đãi cuối năm: license miễn phí 100% đến hết 31/12 — nhận key tại https://app.liveqr.me/licenses, một key mở toàn bộ tính năng (TTS, alert, đồng hồ ± giờ, hũ quà, máy in quà, soundboard, overlay)
 - Ngôn ngữ: tiếng Việt
 - Đối tượng: streamer Việt trên TikTok Live, Facebook Gaming, YouTube Live, Twitch — phát sóng qua OBS Studio, Streamlabs hoặc TikTok Live Studio
 - Mô hình tài chính: phí 5% doanh thu donate hàng tháng (gói Free). Không phí cố định, không phí rút, không bị giữ tiền. Gói Studio (dành cho kênh lớn, MCN, agency) đang phát triển với phí ưu đãi.
@@ -22,7 +22,7 @@
 - Alert OBS realtime có hàng đợi: donate dồn dập vẫn phát tuần tự, không đè âm thanh
 - Alert mascot anime (mới): nhân vật hoạt hình (6 mascot có sẵn như Mèo may mắn, Mèo chibi, Hổ phi thuyền — hoặc upload GIF/PNG riêng tối đa 2MB) chào tên khán giả thay cho card alert truyền thống; 7 màu chữ theo nền stream, chỉnh kích thước 25–500%
 - TTS đọc tên và lời nhắn donate bằng giọng tiếng Việt, cài được ngưỡng mức tối thiểu
-- Đọc bình luận TikTok Live thành giọng nói (TTS, đang thử nghiệm beta — miễn phí): nhập username TikTok, bình luận được đọc lần lượt qua hàng đợi, chỉ phát âm thanh không hiện chữ, không cần cài thêm công cụ như TikFinity
+- Đọc bình luận TikTok Live thành giọng nói (TTS tiếng Việt, qua app desktop LiveQR TikTok): nhập username TikTok trong tab Kết nối, bình luận được đọc lần lượt qua hàng đợi, chỉ phát âm thanh không hiện chữ; giọng LiveQR Web miễn phí 50 lượt/ngày hoặc Google Cloud TTS / ElevenLabs
 - Kiểm duyệt nội dung tiếng Việt: từ điển sẵn + luật tùy chỉnh, chặn lời nhắn thô tục trước khi lên overlay và trước khi TTS đọc
 - Quà tặng animated 7 loại, 3 tier (rail, banner, takeover) hiện trên OBS kiểu TikTok
 - Widget tương tác: vòng quay, thử thách, bình chọn, đồng hồ đếm, PK
@@ -52,9 +52,11 @@
 
 ## Hướng dẫn
 
+- [Tool TikTok Live miễn phí cho streamer Việt](https://liveqr.me/huong-dan/tool-tiktok-live-mien-phi/): tổng hợp bộ tool TikTok Live miễn phí — TTS, alert quà, đồng hồ ± giờ, hũ quà, máy in quà, soundboard, overlay; nhận license miễn phí đến hết 31/12
+- [Hiệu ứng alert quà TikTok Live trên OBS](https://liveqr.me/huong-dan/hieu-ung-qua-tiktok-live/): tạo alert theo quà đích danh, mức coin, follow, vào phòng với ảnh/video/Lottie, pháo hoa avatar, TTS và cooldown
 - [Nhận donate từ nước ngoài qua PayPal](https://liveqr.me/huong-dan/nhan-donate-tu-nuoc-ngoai-paypal/): nhận donate quốc tế qua PayPal — tiền vào thẳng PayPal, alert + TTS realtime trên OBS
 - [Nhận donate TikTok Live về thẳng ngân hàng](https://liveqr.me/huong-dan/nhan-donate-tiktok-live/): hướng dẫn nhận donate TikTok Live qua VietQR, không cần Xu TikTok
-- [Đọc bình luận TikTok Live thành giọng nói](https://liveqr.me/huong-dan/doc-binh-luan-tiktok-live/): cài TTS đọc comment TikTok trên OBS hoặc TikTok Live Studio, so sánh với TikFinity và extension Chrome
+- [Đọc bình luận TikTok Live thành giọng nói](https://liveqr.me/huong-dan/doc-binh-luan-tiktok-live/): cài TTS đọc comment TikTok bằng app desktop LiveQR TikTok, so sánh với TikFinity và extension Chrome
 - [Lấy Google API key để đọc bình luận miễn phí](https://liveqr.me/huong-dan/lay-google-api-key-doc-binh-luan/): tạo và giới hạn Google Cloud Text-to-Speech API key cho LiveQR TikTok
 - [Lấy Euler Stream API key để kết nối TikTok Live](https://liveqr.me/huong-dan/lay-euler-stream-api-key/): tạo Euler API key riêng cho LiveQR TikTok để kết nối và nhận dữ liệu TikTok LIVE
 - [Tạo hiệu ứng vào phòng cho TOP 1 TikTok Live](https://liveqr.me/huong-dan/hieu-ung-vao-phong-top-1-tiktok-live/): cài overlay và effect chào mừng TOP 1 để tăng tương tác, đua hạng trên live
