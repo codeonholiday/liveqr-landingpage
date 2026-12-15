@@ -2,7 +2,9 @@
  * LiveQR landing — Worker cho Cloudflare Workers (static assets).
  * Thay cho Pages Functions cũ (functions/_middleware.js) + _redirects + _routes.json.
  *
- * - /@<streamer> và /_next/* → proxy về app.liveqr.me (trang donate public)
+ * - /@<streamer>, /_next/* và /qr-download → proxy về app.liveqr.me
+ *   (trang donate public + route tải ảnh QR — donate client fetch /qr-download
+ *   tương đối nên trên liveqr.me phải proxy, không thì dính 404 static)
  * - /sitemap.xml → sitemap tĩnh (public/sitemap.xml) ghép thêm /@<streamer>
  *   lấy từ API public directory (api.liveqr.me) để Google index toàn bộ
  *   trang donate mà không cần submit từng URL
@@ -19,7 +21,11 @@ const API_ORIGIN = 'https://api.liveqr.me:443';
 const SITE_ORIGIN = 'https://liveqr.me';
 
 function shouldProxy(pathname) {
-  return pathname.startsWith('/@') || pathname.startsWith('/_next/');
+  return (
+    pathname.startsWith('/@') ||
+    pathname.startsWith('/_next/') ||
+    pathname === '/qr-download'
+  );
 }
 
 async function proxyToApp(request) {
